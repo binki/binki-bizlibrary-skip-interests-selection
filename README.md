@@ -2,6 +2,6 @@ Hide the interests selection dialog thing which appears on the main page in BizL
 
 Completely disables this particular modal (only (hopefully)). See an example of the hidden screen below:
 
-![Select interests screen](https://gist.github.com/user-attachments/assets/0a4d38a8-a502-4193-8c8b-6a5b45abc49a)
+![Select interests screen](https://github.com/user-attachments/assets/9f3934ed-73b3-4e01-aea9-d2019f0302e0)
 
 [Install](binki-bizlibrary-skip-interests-selection.user.js?raw=1)
